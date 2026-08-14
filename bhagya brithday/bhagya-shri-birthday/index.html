@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A premium birthday surprise for Bhagya Shri."
+    />
+    <title>Happy Birthday Bhagya Shri</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <div class="aurora aurora-1"></div>
+    <div class="aurora aurora-2"></div>
+    <div class="aurora aurora-3"></div>
+
+    <button class="floating-btn music-toggle" aria-label="Toggle music" type="button">
+      <span class="music-icon">🎵</span>
+    </button>
+    <button class="floating-btn fullscreen-toggle" aria-label="Toggle fullscreen" type="button">
+      <span>⛶</span>
+    </button>
+
+    <div class="music-indicator hidden" aria-live="polite">
+      <span>🎵</span>
+      <div class="indicator-bars">
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <span class="music-label">Playing</span>
+    </div>
+
+    <main class="page-shell">
+      <section id="secret-entrance" class="secret-entrance section active" aria-label="Opening surprise">
+        <div class="secret-glow"></div>
+        <div class="secret-content reveal-up">
+          <p class="eyebrow">✨ A Little Surprise For You ✨</p>
+          <h1>Bhagya Shri</h1>
+          <p class="secret-text">This isn't just a website...</p>
+          <p class="secret-text secondary">It's a box full of memories.</p>
+          <button id="unlock-button" class="primary-btn" type="button">💝 TAP TWICE TO OPEN 💝</button>
+        </div>
+      </section>
+
+      <section id="birthday-reveal" class="birthday-reveal section" aria-label="Birthday reveal">
+        <div class="sparkles"></div>
+        <div class="confetti-layer" aria-hidden="true"></div>
+        <div class="hero-content reveal-up">
+          <p class="hero-kicker">🎂 HAPPY BIRTHDAY 🎂</p>
+          <h2>BHAGYA SHRI <span>❤️</span></h2>
+          <p>Today isn't just another day...</p>
+          <p>Today is the day someone very special was born.</p>
+          <button id="start-journey" class="primary-btn" type="button">✨ START THE JOURNEY ✨</button>
+        </div>
+      </section>
+
+      <section id="memory-intro" class="story-intro section" aria-label="Memory introduction">
+        <div class="section-badge">Memory Chapter</div>
+        <h3 class="section-title reveal-up">Some memories deserve a little magic.</h3>
+        <p class="section-text reveal-up">From the silly moments to the unforgettable ones, this little journey is made with love.</p>
+      </section>
+
+      <section id="memory-gallery" class="section memory-gallery-section" aria-label="Memory gallery">
+        <div class="section-heading reveal-up">
+          <p class="eyebrow">OUR FAVORITE MOMENTS</p>
+          <h3>Polaroid memories</h3>
+        </div>
+        <div id="memory-gallery-grid" class="memory-gallery-grid"></div>
+      </section>
+
+      <section id="story-section" class="story-section section" aria-label="Photo story">
+        <div class="section-heading reveal-up">
+          <p class="eyebrow">MEMORY STORY</p>
+          <h3>One chapter at a time</h3>
+        </div>
+        <div id="story-container" class="story-container"></div>
+      </section>
+
+      <section id="funny-section" class="section funny-section" aria-label="Funny memories">
+        <div class="section-heading reveal-up">
+          <p class="eyebrow">😂 OKAY... NOW LET'S EXPOSE HER 😂</p>
+          <h3>Don't worry... these memories are staying between us.</h3>
+        </div>
+        <div id="funny-gallery" class="funny-gallery"></div>
+      </section>
+
+      <section id="favorite-memories" class="section favorite-memories" aria-label="Favorite memories">
+        <div class="section-heading reveal-up">
+          <p class="eyebrow">THINGS WE WILL NEVER FORGET</p>
+          <h3>Little details that made everything unforgettable.</h3>
+        </div>
+        <div class="favorite-list">
+          <div class="favorite-item reveal-up">The random conversations.</div>
+          <div class="favorite-item reveal-up">The stupid jokes.</div>
+          <div class="favorite-item reveal-up">The unexpected adventures.</div>
+          <div class="favorite-item reveal-up">The moments where we laughed until we couldn't breathe.</div>
+          <div class="favorite-item reveal-up">The memories that happened without planning.</div>
+        </div>
+      </section>
+
+      <section id="message-section" class="section message-section" aria-label="Birthday message">
+        <div class="section-heading reveal-up">
+          <p class="eyebrow">💌 A MESSAGE FOR YOU</p>
+        </div>
+        <div class="message-card reveal-up">
+          <p>Bhagya Shri,</p>
+          <p>Today is your day.</p>
+          <p>And while a simple 'Happy Birthday' would be enough...</p>
+          <p>you deserve something a little more special.</p>
+          <p>So I collected some of our favorite memories,</p>
+          <p>some completely ridiculous photos,</p>
+          <p>some unforgettable moments,</p>
+          <p>and a whole lot of friendship,</p>
+          <p>just to remind you how special you are.</p>
+          <p>I hope this new year of your life brings you</p>
+          <p>happiness, success, laughter, adventures,</p>
+          <p>and countless memories worth remembering.</p>
+          <p>Never stop being the person you are.</p>
+          <p>Keep smiling.</p>
+          <p>Keep laughing.</p>
+          <p>Keep being wonderfully you.</p>
+          <p>May your life always be filled with friendship, laughter, and beautiful memories.</p>
+          <p>Happy Birthday, Bhagya Shri.</p>
+        </div>
+      </section>
+
+      <section id="countdown-section" class="section countdown-section" aria-label="Surprise countdown">
+        <p class="countdown-intro reveal-up">But wait...</p>
+        <p class="countdown-intro reveal-up">We're not done yet. 👀</p>
+        <p class="countdown-intro reveal-up">There is one more surprise...</p>
+        <div id="countdown" class="countdown reveal-up" aria-live="polite">
+          <span>3</span>
+          <span>2</span>
+          <span>1</span>
+        </div>
+      </section>
+
+      <section id="grand-celebration" class="section grand-celebration" aria-label="Grand birthday celebration">
+        <div class="fireworks" aria-hidden="true"></div>
+        <div class="celebration-content reveal-up">
+          <h3>HAPPY BIRTHDAY</h3>
+          <h4>BHAGYA SHRI ❤️</h4>
+          <p>🎂 🎉 🥳 ❤️ ✨</p>
+          <button id="final-surprise" class="primary-btn" type="button">🎁 ONE LAST THING...</button>
+        </div>
+      </section>
+
+      <section id="final-collage" class="section final-collage" aria-label="Final photo collage">
+        <div class="section-heading reveal-up">
+          <p class="eyebrow">BEST MOMENTS</p>
+          <h3>Our scrapbook of joy</h3>
+        </div>
+        <div id="final-collage-grid" class="final-collage-grid"></div>
+      </section>
+
+      <section id="final-message" class="section final-message" aria-label="Final birthday message">
+        <p>Some people come into our lives...</p>
+        <p>and somehow make ordinary moments unforgettable.</p>
+        <h3>Thank you for all the memories. ❤️</h3>
+        <h4>HAPPY BIRTHDAY BHAGYA SHRI 🎂</h4>
+        <p>Here's to many more laughs, memories, adventures and crazy moments together.</p>
+        <p>❤️ Forever a memory worth keeping ❤️</p>
+      </section>
+    </main>
+
+    <div id="photo-lightbox" class="lightbox hidden" aria-modal="true" role="dialog" aria-label="Photo preview">
+      <button class="lightbox-close" type="button" aria-label="Close photo">×</button>
+      <button class="lightbox-nav prev" type="button" aria-label="Previous photo">‹</button>
+      <div class="lightbox-content">
+        <img src="" alt="Birthday memory" />
+        <div class="lightbox-caption"></div>
+      </div>
+      <button class="lightbox-nav next" type="button" aria-label="Next photo">›</button>
+    </div>
+
+    <script src="data/memories.js"></script>
+    <script src="js/confetti.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/gallery.js"></script>
+    <script src="js/music.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
